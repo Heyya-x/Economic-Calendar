@@ -16,57 +16,12 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-LOCATION:美国
-SUMMARY:📊 美国 12月 联邦基金利率目标上限 (%) 03:00
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 4 | 预测: 4.25 | 公布: 4.25\n-- 美国 12月 联邦基金利率目标下限 (%) ★★★: 前值: 3.75 | 预测: 4 | 公布: 4
-UID:fx678-20261210-3fef6b7d
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-
-END:VEVENTBEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;VALUE=DATE-TIME:20261210T090000
-DESCRIPTION:03:00 Reminder
-END:VALARM
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-LOCATION:美国
-SUMMARY:📊 美国 11月 CPI年率未季调 (%) 21:30
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 3.7 | 预测: 3.7 | 公布: 3.7\n-- 美国 10月 核心CPI年率未季调 (%) ★★★: 前值: 2.6 | 预测: 2.9 | 公布: 2.9\n-- 美国 11月 能源CPI年率-未季调 (%) ★★★: 前值: 20.4 | 预测: - | 公布: 13.9
-UID:fx678-20261210-3f913fb5
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-
-END:VEVENTBEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;VALUE=DATE-TIME:20261210T090000
-DESCRIPTION:21:30 Reminder
-END:VALARM
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-LOCATION:美国
-SUMMARY:📊 美国 截至12月5日当周 初请失业金人数 (万) 21:30
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 18.1 | 预测: 19.1 | 公布: 19.3\n-- 美国 截至11月29日当周 续请失业金人数 (万) ★★★: 前值: 173 | 预测: 171.5 | 公布: 166.1
-UID:fx678-20261210-1c814548
-CATEGORIES:财经数据
-X-MICROSOFT-CDO-BUSYSTATUS:BUSY
-
-END:VEVENTBEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;VALUE=DATE-TIME:20261210T090000
-DESCRIPTION:21:30 Reminder
-END:VALARM
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 LOCATION:美国
 SUMMARY:📊 美国 截至11月28日当周 ADP就业周度发布变动 (万人) 21:15
 DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.9 | 预测: - | 公布: -
-UID:fx678-20261215-51d4d551
+UID:fx678-20261215-193d22d0
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 
@@ -80,8 +35,8 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 LOCATION:美国
 SUMMARY:📊 美国 11月 零售销售月率 (%) 21:30
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.2 | 预测: - | 公布: -\n-- 美国 11月 核心零售销售月率 (%) ★★★: 前值: 0.6 | 预测: - | 公布: -\n-- 美国 11月 零售销售年率 (%) ★★★: 前值: 6.82 | 预测: - | 公布: -\n-- 美国 11月 关联GDP的零售额控制组月率-季调后 (%) ★★★: 前值: 0.6 | 预测: - | 公布: -
-UID:fx678-20261216-5835a360
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 0.2 | 预测: 0 | 公布: -\n-- 美国 11月 核心零售销售月率 (%) ★★★: 前值: 0.6 | 预测: -0.1 | 公布: -\n-- 美国 11月 零售销售年率 (%) ★★★: 前值: 6.82 | 预测: - | 公布: -\n-- 美国 11月 关联GDP的零售额控制组月率-季调后 (%) ★★★: 前值: 0.6 | 预测: 0.4 | 公布: -
+UID:fx678-20261216-0db4f187
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 
@@ -95,8 +50,8 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 LOCATION:美国
 SUMMARY:📊 美国 截至12月12日当周 初请失业金人数 (万) 21:30
-DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值:  | 预测: - | 公布: -\n-- 美国 截至12月5日当周 续请失业金人数 (万) ★★★: 前值:  | 预测: - | 公布: -
-UID:fx678-20261217-42e1e608
+DESCRIPTION:📊 财经数据\n区域: 美国\n重要性: ★★★\n前值: 19.3 | 预测: 19.1 | 公布: -\n-- 美国 截至12月5日当周 续请失业金人数 (万) ★★★: 前值: 166.1 | 预测: - | 公布: -
+UID:fx678-20261217-68b0cd9f
 CATEGORIES:财经数据
 X-MICROSOFT-CDO-BUSYSTATUS:BUSY
 
